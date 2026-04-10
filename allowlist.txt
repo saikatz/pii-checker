@@ -1,0 +1,18 @@
+# PII Checker Allowlist
+# ====================
+# Add values here (one per line) that should be ignored during scanning.
+# Lines starting with # are comments.
+# The built-in allowlist already excludes: 0.0.0.0, 127.0.0.1,
+# 255.255.255.0, 255.255.255.255
+
+# Example: known safe IP addresses
+# 10.0.0.1
+# 192.168.1.1
+
+# Example: test email addresses
+# test@example.com
+# noreply@company.com
+
+# Example: office ZIP codes
+# 10001
+# 90210

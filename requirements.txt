@@ -1,0 +1,10 @@
+pymupdf
+python-pptx
+pillow
+openpyxl
+striprtf
+beautifulsoup4
+lxml
+extract-msg
+odfpy
+python-docx
